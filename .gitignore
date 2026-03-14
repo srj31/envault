@@ -1,0 +1,12 @@
+dist-newstyle/
+*.cabal
+*.hi
+*.o
+*.hi-boot
+*.o-boot
+*.hi-boot.o
+*.o-boot.hi
+*.hi-boot.o-boot
+*.o-boot.hi-boot
+*.hi-boot.o-boot.hi
+.DS_Store
